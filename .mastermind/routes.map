@@ -1,0 +1,10 @@
+# routes.map: per-app field/context routing (monorepos). One rule per line:
+#   <path-glob>   <context-name>
+# The installer compiles each rule into that directory's native, tool-enforced anchor
+# (nested CLAUDE.md / AGENTS.md + a glob-scoped Cursor rule). A missing context is created
+# from the template, using the default field. Delete this file to go back to single-field.
+#
+# Example (uncomment and adapt):
+#   apps/web/**    web
+#   apps/api/**     api
+#   packages/**       shared
